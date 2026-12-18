@@ -1,0 +1,181 @@
+{
+  "name": "Controls",
+  "maps": [
+    {
+      "name": "Player",
+      "id": "96bc7c61-bf58-460f-b4b0-29d34ffb489f",
+      "actions": [
+        {
+          "name": "Move",
+          "id": "36dbb398-8d8a-481c-8f0d-af17e084c1fb",
+          "type": "Value",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "Run",
+          "id": "f2e955d0-9b9f-456d-89fc-766321f879d3",
+          "type": "Button",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "Orbit",
+          "id": "2a2940d8-4e25-48a0-a3cc-6c6a0379767e",
+          "type": "Button",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "Look",
+          "id": "d20f6fbd-eb75-45a9-910d-dbafa991cffa",
+          "type": "Value",
+          "expectedControlType": "Vector2"
+        },
+        {
+          "name": "Zoom",
+          "id": "309ae010-33cb-4177-8e80-f19bc7e2363d",
+          "type": "Value",
+          "expectedControlType": "Axis"
+        },
+        {
+          "name": "ClickTarget",
+          "id": "6992a9b7-28da-4752-8137-c63125fc7800",
+          "type": "Button",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "Use",
+          "id": "4c419a28-7487-45b2-8e64-45f34145f46c",
+          "type": "Button",
+          "expectedControlType": "Button"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "WASD",
+          "id": "8e38e719-d4c3-4c22-9c10-f032ad13f10c",
+          "path": "2DVector",
+          "action": "Move",
+          "isComposite": true
+        },
+        {
+          "name": "up",
+          "id": "d3545a0c-33c3-44c6-84a5-ea346e494f42",
+          "path": "<Keyboard>/w",
+          "action": "Move",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "down",
+          "id": "a179243d-46cd-4690-b2d4-1c1c11d0d815",
+          "path": "<Keyboard>/s",
+          "action": "Move",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "left",
+          "id": "6a0a195d-3b97-4afa-b8c4-b2c316212980",
+          "path": "<Keyboard>/a",
+          "action": "Move",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "right",
+          "id": "ea0a1b8d-8c8e-4ede-befd-eaf78a518c2d",
+          "path": "<Keyboard>/d",
+          "action": "Move",
+          "isPartOfComposite": true
+        },
+        {
+          "name": "",
+          "id": "cd53d39f-b27b-497d-816a-cfa8038e1833",
+          "path": "<Keyboard>/leftShift",
+          "action": "Run",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "a7561c18-596d-4a92-a4b3-382358438e42",
+          "path": "<Keyboard>/rightShift",
+          "action": "Run",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "5d7bc564-e1c4-4179-ad0d-5fa45cf3c713",
+          "path": "<Mouse>/rightButton",
+          "action": "Orbit",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "36d6a6cb-9e73-43e9-94fe-e6742431553e",
+          "path": "<Mouse>/delta",
+          "action": "Look",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "a78dd4c0-1fbd-4dd9-9347-d0981cd4a255",
+          "path": "<Mouse>/scroll/y",
+          "action": "Zoom",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "d1e7aaf8-259e-4288-b4f4-a9dbaf9eacd9",
+          "path": "<Keyboard>/e",
+          "action": "Use",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "0705b733-2051-44df-bbb6-42d3109a4203",
+          "path": "<Mouse>/leftButton",
+          "action": "ClickTarget",
+          "isPartOfComposite": false
+        }
+      ]
+    },
+    {
+      "name": "UI",
+      "id": "d4cdcffb-9734-4090-985f-72d4221e8a67",
+      "actions": [
+        {
+          "name": "Bag",
+          "id": "304eacf7-aaa4-4a54-a28c-13590169d69b",
+          "type": "Button",
+          "expectedControlType": "Button"
+        },
+        {
+          "name": "Pause",
+          "id": "20a38903-78a1-4726-8190-f7d5e3a9e025",
+          "type": "Button",
+          "expectedControlType": "Button"
+        }
+      ],
+      "bindings": [
+        {
+          "name": "",
+          "id": "c960bdbe-7681-4518-aa16-efd98d94a6f2",
+          "path": "<Keyboard>/tab",
+          "action": "Bag",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "151de610-3090-4cba-b5a8-acbf043d04f1",
+          "path": "<Keyboard>/i",
+          "action": "Bag",
+          "isPartOfComposite": false
+        },
+        {
+          "name": "",
+          "id": "68de6ea8-98a4-475e-975b-a61a88cbe2e1",
+          "path": "<Keyboard>/escape",
+          "action": "Pause",
+          "isPartOfComposite": false
+        }
+      ]
+    }
+  ],
+  "controlSchemes": []
+}

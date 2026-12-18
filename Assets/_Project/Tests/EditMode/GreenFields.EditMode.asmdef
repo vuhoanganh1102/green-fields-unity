@@ -1,0 +1,6 @@
+{
+    "name":"GreenFields.EditMode",
+    "references":["GreenFields"],
+    "optionalUnityReferences":["TestAssemblies"],
+    "includePlatforms":["Editor"]
+}

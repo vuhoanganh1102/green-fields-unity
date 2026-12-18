@@ -1,0 +1,5 @@
+{
+    "name":"GreenFields.PlayMode",
+    "references":["GreenFields","Unity.InputSystem"],
+    "optionalUnityReferences":["TestAssemblies"]
+}

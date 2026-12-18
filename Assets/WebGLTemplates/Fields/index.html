@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Đồng Xanh</title>
+<style>
+html,body,canvas{display:block;width:100%;height:100%;margin:0;overflow:hidden;background:#143f37;color:#fff4cd;font-family:system-ui}
+main{position:fixed;inset:0;display:grid;place-content:center;text-align:center}
+h1{font: bold 54px Georgia;margin:0 0 20px}progress{width:100%;accent-color:#ffc650}
+</style>
+<canvas tabindex="0" id="farm"></canvas>
+<main><h1>Đồng Xanh</h1><progress max="1" value="0"></progress><p>Đang mở nông trại…</p></main>
+<script src="Build/{{{ LOADER_FILENAME }}}"></script>
+<script>
+const canvas=document.querySelector('canvas');
+createUnityInstance(canvas,{
+ dataUrl:"Build/{{{ DATA_FILENAME }}}",
+ frameworkUrl:"Build/{{{ FRAMEWORK_FILENAME }}}",
+ codeUrl:"Build/{{{ CODE_FILENAME }}}",
+ streamingAssetsUrl:"StreamingAssets",
+ companyName:"GreenFields",productName:"Đồng Xanh",productVersion:"1.0",
+ devicePixelRatio:Math.min(window.devicePixelRatio,1.5)
+},n=>document.querySelector('progress').value=n).then(instance=>{
+ document.querySelector('main').remove(); canvas.focus();
+}).catch(e=>document.querySelector('p').textContent=e.message||e);
+</script>
+</html>

@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ddd67ff255ad2cbaf841f3e009a38211, type: 3}
+  m_Name: Farm
+  m_EditorClassIdentifier: GreenFields::GreenFields.Core.FarmConfig
+  balance:
+    coins: 50
+    reward: 10
+    tools: 2
+    clearXp: 1
+    slots: 3
+    tutorialSeconds: 10
+    visitorDelay: 90
+    cancelDelay: 60
+    buyerCount: 2
+    orderCount: 3
+    bakeryLevel: 2
+    millLevel: 3
+    truckLevel: 4
+    retail: 1.3
+    truck: 1.1
+    truckXp: 0.5
+    start: 040000000000000000000000000000000000000002000000000000000000000000000000020000000000000000000000i
+    sell: 020000000500000008000000080000000e000000030000001a0000000000000000000000000000000000000000000000i
+    cost: 000000000000000000000000000000000000000004000000000000000a0000000a000000010000000300000005000000i
+    unlock: 010000000200000005000000010000000200000001000000050000000500000005000000010000000200000005000000i
+    seconds: 1e000000780000002c0100003c0000003c0000003c000000b4000000i
+    amount: 02000000020000000200000001000000010000000300000001000000i
+    xp: 01000000020000000300000002000000040000000200000007000000i
+    levels: 000000000f000000320000006e000000c8000000i
+    plots: 060000000600000009000000090000000f000000i
+    capacity: 3200000032000000320000004b0000004b000000i
+    hens: 0100000001000000030000000300000003000000i
+    names:
+    - "L\xFAa m\xEC"
+    - "Ng\xF4"
+    - "\u0110\u1EADu n\xE0nh"
+    - "Tr\u1EE9ng"
+    - "B\xE1nh m\xEC"
+    - "C\xE1m g\xE0"
+    - "B\xE1nh ng\xF4"
+    - "R\xECu"
+    - "X\u1EBBng"
+    - "H\u1EA1t l\xFAa m\xEC"
+    - "H\u1EA1t ng\xF4"
+    - "H\u1EA1t \u0111\u1EADu n\xE0nh"
+    features:
+    - "L\xFAa m\xEC \xB7 Chu\u1ED3ng g\xE0 \xB7 6 \xF4 \u0111\u1EA5t"
+    - "Ng\xF4 \xB7 L\xF2 b\xE1nh m\xEC \xB7 Kh\xE1ch mua l\u1EBB"
+    - "M\xE1y xay \xB7 9 \xF4 \u0111\u1EA5t \xB7 3 g\xE0"
+    - "Xe t\u1EA3i \xB7 Kho 75"
+    - "\u0110\u1EADu n\xE0nh \xB7 B\xE1nh ng\xF4 \xB7 R\xECu v\xE0 x\u1EBBng \xB7 6 \xF4 m\u1EDBi"
+    recipes:
+    - inputs: 03000000i
+    - inputs: 0200000001000000i
+    - inputs: 00000000020000000000000001000000i
+    quests:
+    - level: 1
+      kind: 0
+      item: 0
+      count: 4
+      coins: 5
+      text: "Thu ho\u1EA1ch 4 l\xFAa m\xEC"
+    - level: 1
+      kind: 0
+      item: 3
+      count: 1
+      coins: 5
+      text: "Cho g\xE0 \u0103n r\u1ED3i nh\u1EB7t 1 tr\u1EE9ng"
+    - level: 2
+      kind: 0
+      item: 1
+      count: 2
+      coins: 5
+      text: "Mua h\u1EA1t ng\xF4, tr\u1ED3ng v\xE0 thu 2 ng\xF4"
+    - level: 2
+      kind: 0
+      item: 4
+      count: 1
+      coins: 10
+      text: "N\u01B0\u1EDBng 1 b\xE1nh m\xEC \u1EDF L\xF2 b\xE1nh m\xEC"
+    - level: 2
+      kind: 1
+      item: -1
+      count: 2
+      coins: 10
+      text: "B\xE1n h\xE0ng cho 2 kh\xE1ch mua l\u1EBB"
+    - level: 3
+      kind: 0
+      item: 5
+      count: 3
+      coins: 10
+      text: "Xay 3 c\xE1m g\xE0 \u1EDF M\xE1y xay"
+    - level: 3
+      kind: 4
+      item: -1
+      count: 3
+      coins: 5
+      text: "Cho g\xE0 \u0103n 3 l\u1EA7n"
+    - level: 3
+      kind: 0
+      item: 3
+      count: 3
+      coins: 10
+      text: "Nh\u1EB7t 3 tr\u1EE9ng"
+    - level: 4
+      kind: 2
+      item: -1
+      count: 2
+      coins: 15
+      text: "Giao 2 \u0111\u01A1n xe t\u1EA3i"
+    - level: 4
+      kind: 1
+      item: -1
+      count: 2
+      coins: 10
+      text: "B\xE1n h\xE0ng cho 2 kh\xE1ch mua l\u1EBB"
+    - level: 5
+      kind: 3
+      item: -1
+      count: 6
+      coins: 15
+      text: "D\u1ECDn 6 \xF4 m\u1EDBi b\u1EB1ng r\xECu v\xE0 x\u1EBBng"
+    - level: 5
+      kind: 0
+      item: 2
+      count: 2
+      coins: 10
+      text: "Tr\u1ED3ng v\xE0 thu 2 \u0111\u1EADu n\xE0nh"
+    - level: 5
+      kind: 0
+      item: 6
+      count: 1
+      coins: 20
+      text: "N\u01B0\u1EDBng 1 b\xE1nh ng\xF4"
+  controls: {fileID: -944628639613478452, guid: 4f84ee7442a819698bd5db8d00094660, type: 3}
+  font: {fileID: 12800000, guid: f0261c6ab35c48d2298b608780b3918e, type: 3}
+  shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  farmers:
+  - {fileID: 9141565576487601324, guid: afc55b5d10b4d0ec88f3a34c327119d9, type: 3}
+  - {fileID: 5091377316874548531, guid: 7f2f98de835fbdeae96f36d782884131, type: 3}
